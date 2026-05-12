@@ -18,7 +18,3 @@ def rush(x, y):
     for _ in range(y - 2):
         print("|" + " " * (x - 2) + "|")
     print("o" + "-" * (x - 2) + "o")
-
-rush(1, 1)
-rush(1,5)
-rush(4,4)

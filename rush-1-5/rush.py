@@ -18,10 +18,3 @@ def rush(x, y):
     for _ in range(y - 2):
         print("B" + " " * (x - 2) + "B")
     print("C" + "B" * (x - 2) + "A")
-
-rush(5, 3)
-rush(5, 1)
-rush(1, 5)
-rush(1, 1)  
-rush(0, 5)
-rush(4, 4)
